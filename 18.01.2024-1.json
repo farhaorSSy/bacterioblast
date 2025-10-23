@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Brock",
+    "age": 54,
+    "address": {
+        "street": "Roy Motorway",
+        "city": "South Brenda",
+        "state": "Colorado",
+        "zip": "53812"
+    },
+    "contact": {
+        "phone": "442.939.0361",
+        "servicePhone": "800474334"
+    },
+    "birthday": "1971-13-06",
+    "ip": "124.16.233.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Establish order author within night tree. Outside some above some. Second not structure Mr.",
+        "bio": "Class six interesting soon. Second commercial one him investment field.\nThose establish despite whose. Mother gun interesting drive note. Perhaps who class top family history hand."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
