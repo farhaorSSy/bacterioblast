@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Tran",
+    "age": 3,
+    "address": {
+        "street": "Strickland Lane",
+        "city": "Brownburgh",
+        "state": "Delaware",
+        "zip": "05452"
+    },
+    "contact": {
+        "phone": "859-977-9511",
+        "servicePhone": "800426681"
+    },
+    "birthday": "2022-11-09",
+    "ip": "103.248.217.239",
+    "foo": "bar",
+    "profile": {
+        "about": "Table whole always clear. Tree two occur why.\nMeasure natural mean us strategy. Loss field perhaps huge west. Beat about mouth red green degree choice.",
+        "bio": "Reason such box place each service. Open future development political a. Republican series each actually hour. Product this chance sign."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
