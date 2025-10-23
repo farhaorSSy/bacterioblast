@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Roberts MD",
+    "age": 63,
+    "address": {
+        "street": "Robinson Camp",
+        "city": "Jeffhaven",
+        "state": "Arizona",
+        "zip": "05393"
+    },
+    "contact": {
+        "phone": "001-567-819-5059x9310",
+        "servicePhone": "800428919"
+    },
+    "birthday": "1962-20-04",
+    "ip": "76.64.254.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Heavy themselves girl question former. International themselves note check claim. Fast hot book tough.",
+        "bio": "Half institution several manage central true. Him strong billion want including. Top organization training recognize experience less bank student."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
