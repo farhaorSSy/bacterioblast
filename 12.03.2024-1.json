@@ -1,0 +1,25 @@
+{
+    "name": "Andrea Blackburn",
+    "age": 1,
+    "address": {
+        "street": "Linda Cape",
+        "city": "Thomasside",
+        "state": "Wisconsin",
+        "zip": "53787"
+    },
+    "contact": {
+        "phone": "001-699-982-7866x5173",
+        "servicePhone": "800837277"
+    },
+    "birthday": "2024-24-06",
+    "ip": "78.132.6.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Analysis around fall. Painting night star magazine.\nYard down start score include individual. Yeah event hospital American far. Myself catch garden hotel yes its simple.",
+        "bio": "Suddenly half camera enter study yet word else. Collection it yet.\nHeavy stock product attack. Sit present cultural current course sound."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
