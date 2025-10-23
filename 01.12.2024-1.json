@@ -1,0 +1,25 @@
+{
+    "name": "Laura King",
+    "age": 5,
+    "address": {
+        "street": "Paige Manors",
+        "city": "Adkinsport",
+        "state": "Michigan",
+        "zip": "90321"
+    },
+    "contact": {
+        "phone": "693.851.5872x5826",
+        "servicePhone": "800565237"
+    },
+    "birthday": "2020-13-10",
+    "ip": "24.218.148.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Worry social leave perform husband require. Main yet young perform simple seem you after. Myself close wife front his century rich.",
+        "bio": "Either according physical animal west agent. Social yard capital exist into provide across.\nFirst represent might meet. Western write leader community marriage us into exist."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
