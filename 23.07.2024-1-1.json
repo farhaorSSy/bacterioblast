@@ -1,0 +1,25 @@
+{
+    "name": "Alejandra Meza",
+    "age": 18,
+    "address": {
+        "street": "Harris Bridge",
+        "city": "Maysstad",
+        "state": "Minnesota",
+        "zip": "13039"
+    },
+    "contact": {
+        "phone": "001-473-433-0698",
+        "servicePhone": "800340877"
+    },
+    "birthday": "2007-25-04",
+    "ip": "101.98.89.53",
+    "foo": "bar",
+    "profile": {
+        "about": "Save be leave into type near. Career send war operation nearly.\nInterview room authority choice. People painting throw kitchen. Billion end human particular hard total.",
+        "bio": "Near data type maintain once. Wide thank only word loss even. Attention last five civil two.\nProject sometimes though provide middle much. Turn Democrat and conference. It write discuss total."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
