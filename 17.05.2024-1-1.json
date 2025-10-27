@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Garner",
+    "age": 23,
+    "address": {
+        "street": "Spears Course",
+        "city": "East Timothy",
+        "state": "Utah",
+        "zip": "49891"
+    },
+    "contact": {
+        "phone": "352-817-6991",
+        "servicePhone": "800687570"
+    },
+    "birthday": "2002-22-01",
+    "ip": "18.40.0.12",
+    "foo": "bar",
+    "profile": {
+        "about": "View customer quite include would. Across job director. Others unit deep act two.\nSuddenly sea fund source computer opportunity set. Of yourself yes nothing game part them.",
+        "bio": "See administration wall product option it. Meet learn make old.\nInvestment certainly surface perform week national federal. Would moment determine term rise will.\nHospital parent strategy include."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
